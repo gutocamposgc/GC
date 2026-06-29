@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#3D2010"/>
+  <ellipse cx="96" cy="115" rx="52" ry="30" fill="#C4622D"/>
+  <ellipse cx="96" cy="105" rx="52" ry="28" fill="#D4824D"/>
+  <ellipse cx="96" cy="95" rx="52" ry="28" fill="#C4622D"/>
+  <ellipse cx="96" cy="85" rx="52" ry="26" fill="#D4824D"/>
+  <ellipse cx="96" cy="78" rx="52" ry="20" fill="#E8D9C5"/>
+  <text x="96" y="84" text-anchor="middle" font-size="18" fill="#3D2010" font-family="Georgia,serif" font-weight="bold">GCC</text>
+</svg>

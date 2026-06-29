@@ -1,0 +1,13 @@
+{
+  "name": "Estoque · Guto Campos Cerâmica",
+  "short_name": "Estoque GCC",
+  "description": "Controle de estoque do ateliê de cerâmica",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F5EFE6",
+  "theme_color": "#3D2010",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
